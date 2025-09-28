@@ -9,6 +9,10 @@
     align-items: center;
     background-image: linear-gradient( dodgerblue, rgb(18, 97, 175), dodgerblue);
     color: white;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
 }
 
 .first-letter{
