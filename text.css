@@ -1,0 +1,55 @@
+
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.content{
+    width: 80vh;
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.test{
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.logo{
+    width: 200px;
+    transition: 0.5s;
+}
+
+.inside-img{
+    font-size: 20px;
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: white;
+    background-color: rgba(7, 7, 7, 0.466);
+    width: 200px;
+    height: 125px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: 0.5s;
+}
+
+.test:hover img{
+    transform: scale(1.6);
+}
+
+.test:hover .inside-img{
+    opacity: 1;
+}
